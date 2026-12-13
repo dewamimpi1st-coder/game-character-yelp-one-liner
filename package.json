@@ -1,0 +1,1 @@
+{"description":"One Yelp review by a game character rating the player who controls him.","license":"MIT","name":"game-character-yelp-one-liner","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
